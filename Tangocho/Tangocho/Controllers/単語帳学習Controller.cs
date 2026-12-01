@@ -4,7 +4,6 @@ using Marimo.Tangocho.InputModels;
 using Marimo.Tangocho.ViewModels;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -57,7 +56,7 @@ namespace Marimo.Tangocho.Controllers
                  ).Single().正解済み = true;
             }
 
-            if(回答状態.残りの問題.IsEmpty())
+            if (!回答状態.残りの問題.Any())
             {
                 return RedirectToAction("索引", "ホーム");
             }

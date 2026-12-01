@@ -8,7 +8,6 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Marimo.Tangocho.ViewModels;
 using Marimo.Tangocho.Services;
-using Newtonsoft.Json;
 using Marimo.Tangocho.DomainModels;
 using Marimo.Tangocho.InputModels;
 using Marimo.Tangocho.Commons;

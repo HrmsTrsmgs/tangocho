@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Newtonsoft.Json;
+using System.Text.Json;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -24,12 +24,12 @@ namespace Marimo.Tangocho.Commons
             {
                 return new T();
             }
-            return JsonConvert.DeserializeObject<T>(str);
+            return JsonSerializer.Deserialize<T>(str);
         }
 
         public void Setセッション<T>(T value)
         {
-            HttpContext.Session.SetString(typeof(T).FullName, JsonConvert.SerializeObject(value));
+            HttpContext.Session.SetString(typeof(T).FullName, JsonSerializer.Serialize(value));
         }
     }
 }
