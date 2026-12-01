@@ -30,7 +30,7 @@ namespace Marimo.Tangocho.Services
                         select item.BodyText)
                         .FirstOrDefault()
                 where 意味 != null
-                select new 辞書項目 { 単語 = 単語, 意味 = 意味 }).Distinct(x => x.単語);
+                select new 辞書項目 { 単語 = 単語, 意味 = 意味 }).DistinctBy(x => x.単語);
             return モデル;
         }
     }

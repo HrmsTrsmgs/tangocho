@@ -1,4 +1,4 @@
-﻿@using Marimo.Tangocho.ViewModels;
+﻿﻿@using Marimo.Tangocho.ViewModels;
 @model 単語帳学習ViewModel
 <!DOCTYPE html>
 <html>
@@ -11,7 +11,7 @@
         <h1>@Model.出題された問題.単語</h1>の意味は？
         @foreach (var item in Model.選択肢)
         {
-        @using (Html.BeginForm("答える", "単語帳学習", FormMethod.Post))
+        using (Html.BeginForm("答える", "単語帳学習", FormMethod.Post))
         {
         <input type="hidden" name="問題の単語" value="@Model.出題された問題.単語" />
         <input type="hidden" name="答えに対応する単語" value="@item.単語" />

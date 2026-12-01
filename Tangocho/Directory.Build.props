@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**;bower_components/**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>
