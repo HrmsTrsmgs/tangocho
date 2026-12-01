@@ -1,4 +1,6 @@
-﻿using Marimo.LinqToDejizo;
+﻿#nullable enable
+
+using Marimo.LinqToDejizo;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Session;
 using System;

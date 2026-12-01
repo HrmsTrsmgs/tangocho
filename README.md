@@ -6,7 +6,7 @@
 
 ## ローカルで起動
 
-.NET 11 SDK を使います。先に [LinqToDejizo のビルド手順](https://github.com/HrmsTrsmgs/LinqToDejizo) で、親ディレクトリの `marimo-packages` に `Marimo.ExpressionTreeParserCombinators` と `Marimo.LinqToDejizo` の 0.1.0 を用意してください。
+.NET 11 SDK を使います。先に [LinqToDejizo のビルド手順](https://github.com/HrmsTrsmgs/LinqToDejizo) で、親ディレクトリの `marimo-packages` に `Marimo.ExpressionTreeParserCombinators` と `Marimo.LinqToDejizo` の 0.1.1 を用意してください。
 
 ```powershell
 $feed = (Resolve-Path ../marimo-packages).Path

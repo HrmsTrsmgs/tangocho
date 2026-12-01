@@ -1,4 +1,6 @@
-﻿using Marimo.LinqToDejizo;
+﻿#nullable enable
+
+using Marimo.LinqToDejizo;
 using Marimo.Tangocho.DomainModels;
 using Marimo.Tangocho.InputModels;
 using Marimo.Tangocho.ViewModels;
