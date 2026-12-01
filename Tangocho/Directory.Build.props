@@ -1,6 +1,6 @@
 <Project>
   <PropertyGroup>
     <UseArtifactsOutput>true</UseArtifactsOutput>
-    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**;bower_components/**</DefaultItemExcludes>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**;bower_components/**;wwwroot/lib/**</DefaultItemExcludes>
   </PropertyGroup>
 </Project>
