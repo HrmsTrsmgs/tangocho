@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Marimo.LinqToDejizo" Version="0.1.0" />
+    <PackageReference Include="Marimo.LinqToDejizo" Version="0.1.1" />
     <PackageReference Include="Microsoft.ApplicationInsights.AspNetCore" Version="3.2.0" />
   </ItemGroup>
 

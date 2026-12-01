@@ -17,9 +17,10 @@ namespace Marimo.Tangocho.Commons
             return モデル;
         }
 
-        public T Getセッション<T>() where T : new()
+#nullable enable
+        public T? Getセッション<T>() where T : new()
         {
-            var str = HttpContext.Session.GetString(typeof(T).FullName);
+            var str = HttpContext.Session.GetString(セッションキー<T>());
             if (str == null)
             {
                 return new T();
@@ -27,9 +28,12 @@ namespace Marimo.Tangocho.Commons
             return JsonSerializer.Deserialize<T>(str);
         }
 
-        public void Setセッション<T>(T value)
+        static string セッションキー<T>() =>
+            typeof(T).FullName ?? throw new InvalidOperationException("セッションの型には完全名が必要です。");
+
+        public void Setセッション<T>(T? value)
         {
-            HttpContext.Session.SetString(typeof(T).FullName, JsonSerializer.Serialize(value));
+            HttpContext.Session.SetString(セッションキー<T>(), JsonSerializer.Serialize(value));
         }
     }
 }
